@@ -111,7 +111,7 @@ Agris is a real federated graph: two subgraphs composed into one supergraph and 
 | 🧑‍💻 The code     | **[TypeScript](https://github.com/microsoft/TypeScript)**, strict                                                                                                                                                     | End to end, with upstream data treated as `unknown` until validated.                          |
 |                 | **[XState](https://github.com/statelyai/xstate)**, **[Effect](https://github.com/Effect-TS/effect)**, **[Effect Schema](https://github.com/Effect-TS/effect/blob/main/packages/effect/src/Schema.ts)**                | State machines for the connection pool and transport; typed effects; validation at the edges. |
 | 🛠️ The workshop | **[Alchemy](https://github.com/alchemy-run/alchemy)**                                                                                                                                                                 | The deploy definition: the demo, the docs site and your copy as stages of one Effect stack.   |
-|                 | **[moon](https://github.com/moonrepo/moon)**, **[proto](https://github.com/moonrepo/proto)**, **[pnpm](https://github.com/pnpm/pnpm)**                                                                                | Cached tasks, pinned toolchains, one workspace catalog.                                       |
+|                 | **[moon](https://github.com/titon/moon)**, **[proto](https://github.com/titon/proto)**, **[pnpm](https://github.com/pnpm/pnpm)**                                                                                      | Cached tasks, pinned toolchains, one workspace catalog.                                       |
 |                 | **[oxlint and oxfmt](https://github.com/oxc-project/oxc)**                                                                                                                                                            | Linting and formatting in milliseconds.                                                       |
 |                 | **[Vitest](https://github.com/vitest-dev/vitest)** with the [Cloudflare Workers pool](https://github.com/cloudflare/workers-sdk/tree/main/packages/vitest-plugin), **[Gherkin](https://github.com/cucumber/gherkin)** | Every promise is a plain-English scenario, run headless, in-process and in real Workers.      |
 |                 | **[Astro](https://github.com/withastro/astro)**                                                                                                                                                                       | The static website and `/llms.txt`.                                                           |
@@ -140,8 +140,8 @@ Only the gateway is public. More in [docs/architecture.md](docs/architecture.md)
 You need a Cloudflare account, plus `git` and `curl`. The default settings deploy on the Workers Free plan; a paid plan lets you raise `SUBREQUEST_LIMIT`.
 
 ```sh
-curl -fsSLO https://github.com/moonrepo/proto/releases/download/v0.63.1/proto_cli-installer.sh   # proto 0.63.1, as .prototools pins
-echo "e33cc6e6e1834ac3d769e311415b4a12013ae33fe2b27cdcf34340a62d97c2b6  proto_cli-installer.sh" | sha256sum -c
+curl -fsSLO https://github.com/titon/proto/releases/download/v0.65.3/proto_cli-installer.sh   # as .prototools pins
+echo "2bc4f32ce31a5850542013b0eb4f3c63e0b72a4d1a6240b8190a86b827f6c19a  proto_cli-installer.sh" | sha256sum -c
 PROTO_HOME="$HOME/.proto" PROTO_CLI_NO_MODIFY_PATH=1 sh proto_cli-installer.sh && ~/.proto/bin/proto setup   # open a new shell after
 git clone https://github.com/Hebilicious/agris.git && cd agris
 proto install && pnpm install

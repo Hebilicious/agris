@@ -26,7 +26,7 @@ const PIPED_INSTALL = /\b(?:curl|wget)\b[^\n]*\|\s*(?:sudo\s+)?(?:ba|z|da)?sh\b/
 function pinOf(file: string, version: string): string {
   if (file === "website/src/site.ts") return `PROTO_VERSION = "${version}"`;
   if (file.endsWith(".yml")) return `proto-version: "${version}"`;
-  return `https://github.com/moonrepo/proto/releases/download/v${version}/proto_cli-installer.sh`;
+  return `https://github.com/titon/proto/releases/download/v${version}/proto_cli-installer.sh`;
 }
 
 const steps: readonly StepDefinition<ToolchainInstallWorld>[] = [
@@ -41,7 +41,7 @@ const steps: readonly StepDefinition<ToolchainInstallWorld>[] = [
     for (const { file = "" } of table.hashes) {
       const text = read(file);
       assert.ok(text.includes(pinOf(file, version)), `${file} installs proto ${version}`);
-      const named: string[] = [...text.matchAll(/moonrepo\/proto\/releases\/download\/v([0-9.]+)\//g)].map(
+      const named: string[] = [...text.matchAll(/(?:moonrepo|titon)\/proto\/releases\/download\/v([0-9.]+)\//g)].map(
         (match) => match[1] ?? "",
       );
       assert.deepEqual(
