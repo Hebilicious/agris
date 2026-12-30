@@ -71,7 +71,9 @@ tasks:
     inputs: ["features/**/*", "support/**/*.ts", "*.ts", "package.json", "@group(agris-sources)"]
     options:
       cache: false
-      mutex: "workers-runtime"
+      lock:
+        type: "mutex"
+        name: "workers-runtime"
 
   test-catalog-worker:
     description: "Run the production catalog Worker entrypoint against its bundled immutable artifact."
@@ -81,7 +83,9 @@ tasks:
     inputs: ["features/**/*", "support/**/*.ts", "*.ts", "package.json", "@group(agris-sources)"]
     options:
       cache: false
-      mutex: "workers-runtime"
+      lock:
+        type: "mutex"
+        name: "workers-runtime"
 
   test:
     description: "Run every local test suite: headless, integration and Workers runtime evidence."

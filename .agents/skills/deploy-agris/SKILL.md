@@ -10,10 +10,10 @@ The result is a gateway URL on the user's account that passed `/health` and a sa
 ## 1. Toolchain
 
 ```sh
-# Skip these three lines if `proto --version` already works. 0.63.1 is the proto version .prototools pins; the
+# Skip these three lines if `proto --version` already works. The release matches `.prototools`; the
 # checksum is its installer's, and PROTO_HOME makes the installer put proto in ~/.proto whatever the shell sets.
-curl -fsSLO https://github.com/moonrepo/proto/releases/download/v0.63.1/proto_cli-installer.sh
-echo "e33cc6e6e1834ac3d769e311415b4a12013ae33fe2b27cdcf34340a62d97c2b6  proto_cli-installer.sh" | sha256sum -c
+curl -fsSLO https://github.com/titon/proto/releases/download/v0.65.3/proto_cli-installer.sh
+echo "2bc4f32ce31a5850542013b0eb4f3c63e0b72a4d1a6240b8190a86b827f6c19a  proto_cli-installer.sh" | sha256sum -c
 PROTO_HOME="$HOME/.proto" PROTO_CLI_NO_MODIFY_PATH=1 sh proto_cli-installer.sh && ~/.proto/bin/proto setup --yes
 git clone https://github.com/Hebilicious/agris.git && cd agris   # skip if already in a clone
 proto install

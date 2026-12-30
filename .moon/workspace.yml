@@ -22,7 +22,6 @@ projects:
 
 defaultProject: "agris"
 telemetry: false
-versionConstraint: ">=2.5.3 <2.6.0"
 
 vcs:
   defaultBranch: "main"

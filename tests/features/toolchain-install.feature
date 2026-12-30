@@ -17,7 +17,7 @@ Feature: Toolchain install
 
   @scenario:toolchain-install-checks-installer @provenance:spec @i1
   Scenario: Every install instruction checks the installer and installs proto where it then runs it from
-    Given .prototools pins proto 0.63.1, whose installer has the SHA-256 e33cc6e6e1834ac3d769e311415b4a12013ae33fe2b27cdcf34340a62d97c2b6
+    Given .prototools pins proto 0.65.3, whose installer has the SHA-256 2bc4f32ce31a5850542013b0eb4f3c63e0b72a4d1a6240b8190a86b827f6c19a
     Then these files check that SHA-256 before running the installer, and run it with PROTO_HOME set to ~/.proto
       | file                                 |
       | README.md                            |
