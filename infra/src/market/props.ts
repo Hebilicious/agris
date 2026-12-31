@@ -1,4 +1,4 @@
-import * as Cloudflare from "alchemy/Cloudflare";
+import * as Cloudflare from "@alchemy.run/cloudflare";
 
 import type { DeploymentSettings } from "../settings.ts";
 import { bundleOptions, compatibility, localPort, observability, privateSurface, subrequestLimit } from "../stack.ts";

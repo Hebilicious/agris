@@ -1,4 +1,4 @@
-import * as Cloudflare from "alchemy/Cloudflare";
+import * as Cloudflare from "@alchemy.run/cloudflare";
 
 import { DEFAULT_SUBREQUEST_LIMIT } from "@agris/invocation-budget/subrequest-limit";
 

@@ -16,6 +16,7 @@
     "@agris/gateway-worker": "workspace:*",
     "@agris/invocation-budget": "workspace:*",
     "@agris/market-worker": "workspace:*",
+    "@alchemy.run/cloudflare": "catalog:",
     "@cloudflare/workers-types": "catalog:",
     "@effect/platform-node": "catalog:",
     "@types/node": "catalog:",

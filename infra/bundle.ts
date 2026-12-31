@@ -13,8 +13,8 @@ import { rm } from "node:fs/promises";
 import { resolve } from "node:path";
 
 import * as NodeServices from "@effect/platform-node/NodeServices";
-import { getCompatibility } from "alchemy/Cloudflare/Workers/Compatibility";
-import { WorkerBundle } from "alchemy/Cloudflare/Workers/Sources/Rolldown";
+import { getCompatibility } from "@alchemy.run/cloudflare/Workers/Compatibility";
+import { WorkerBundle } from "@alchemy.run/cloudflare/Workers/Sources/Rolldown";
 import * as Context from "effect/Context";
 import * as Effect from "effect/Effect";
 
