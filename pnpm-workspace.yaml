@@ -12,11 +12,13 @@ allowBuilds:
   "@apollo/protobufjs@1.2.8": true
   esbuild@0.28.1: true
   sharp@0.35.5: true
+  workerd: set this to true or false
   workerd@1.20260815.1: true
   workerd@1.20260820.1: true
   workerd@1.20260918.1: true
   workerd@1.20260926.1: true
   workerd@1.20261002.1: true
+  workerd@1.20261117.1: true
 
 overrides:
   # The Workers test pool runs against the same Miniflare release the rest of the toolchain uses.
@@ -46,9 +48,6 @@ minimumReleaseAgeExclude:
   - "@cloudflare/workerd-windows-64@1.20260824.1 || 1.20260828.1"
   - workerd@1.20260824.1 || 1.20260828.1
   - xstate@6.0.0-alpha.61
-  - "@alchemy.run/cloudflare-runtime@2.0.0-beta.83"
-  - "@alchemy.run/floci@2.0.0-beta.83"
-  - "@alchemy.run/node-utils@2.0.0-beta.83"
   - "@distilled.cloud/acme@1.0.0-rc.15"
   - "@distilled.cloud/aws@1.0.0-rc.15"
   - "@distilled.cloud/axiom@1.0.0-rc.15"
@@ -67,11 +66,11 @@ minimumReleaseAgeExclude:
   - "@distilled.cloud/stripe@1.0.0-rc.15"
   - "@distilled.cloud/turso@1.0.0-rc.15"
   - "@distilled.cloud/zerossl@1.0.0-rc.15"
-  - alchemy@2.0.0-beta.83
 
 # The one version of every external package. Each package.json names it with `catalog:`.
 catalogMode: strict
 catalog:
+  "@alchemy.run/cloudflare": "2.0.0-beta.88"
   "@apollo/subgraph": "2.14.4"
   "@cloudflare/vitest-pool-workers": "0.22.0"
   "@cloudflare/workers-types": "5.20260828.1"
@@ -79,7 +78,7 @@ catalog:
   "@cucumber/gherkin": "^42.0.1"
   "@cucumber/messages": "^34.2.1"
   "@cucumber/tag-expressions": "^11.0.1"
-  "@effect/platform-node": "4.0.0"
+  "@effect/platform-node": "4.2.2"
   "@graphql-hive/gateway-runtime": "2.12.1"
   "@graphql-mesh/compose-cli": "1.8.1"
   "@graphql-mesh/transport-http": "1.2.1"
@@ -89,9 +88,9 @@ catalog:
   "@pothos/plugin-federation": "4.5.3"
   "@types/node": "^24.0.0"
   "@types/ws": "8.18.1"
-  alchemy: "2.0.0-beta.83"
+  alchemy: "2.0.0-beta.88"
   astro: "7.3.8"
-  effect: "4.0.0"
+  effect: "4.2.2"
   fast-check: "^4.9.0"
   graphql: "16.14.2"
   graphql-yoga: "5.22.0"

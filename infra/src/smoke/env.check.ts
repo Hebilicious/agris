@@ -1,6 +1,6 @@
 import type { SmokeGatewayEnv } from "@agris/gateway-worker/env";
 import type { MarketEnv } from "@agris/market-worker/env";
-import type * as Cloudflare from "alchemy/Cloudflare";
+import type * as Cloudflare from "@alchemy.run/cloudflare";
 
 import type { hostGatewayProps, hostMarketProps } from "./props.ts";
 
